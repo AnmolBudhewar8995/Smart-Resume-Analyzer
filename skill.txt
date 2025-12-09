@@ -1,0 +1,21 @@
+python
+pandas
+numpy
+scikit-learn
+tensorflow
+pytorch
+sql
+postgresql
+aws
+docker
+kubernetes
+nlp
+computer vision
+data analysis
+excel
+power bi
+spark
+java
+c++
+javascript
+react
